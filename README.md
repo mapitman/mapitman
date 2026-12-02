@@ -3,7 +3,7 @@
 #### 👷 Check out what I'm currently working on
 
 - [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) - Hollywood in a Docker Container - &#34;It&#39;s a UNIX system!&#34; (1 week ago)
-- [mapitman/zoom-detector](https://github.com/mapitman/zoom-detector) - Detects Zoom meeting start and stop and sends messages to an MQTT broker. (4 weeks ago)
+- [mapitman/zoom-detector](https://github.com/mapitman/zoom-detector) - Detects Zoom meeting start and stop and sends messages to an MQTT broker. (1 month ago)
 - [mapitman/mycasts-android](https://github.com/mapitman/mycasts-android) - A podcast listener for Android (1 month ago)
 - [mapitman/dotfiles](https://github.com/mapitman/dotfiles) - My dotfiles. Managed with YADM - https://yadm.io (1 month ago)
 - [mapitman/mdview](https://github.com/mapitman/mdview) - Convert markdown to HTML and launch it in a browser. (1 month ago)
@@ -48,7 +48,7 @@
 - [Require at least 3 panes](https://github.com/mapitman/hollywood-directors-cut/pull/26) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (1 week ago)
 - [Draw pictures and video with Kitty graphics when supported](https://github.com/mapitman/hollywood-directors-cut/pull/25) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (1 week ago)
 - [Replace screensaver widgets with hacker-style widgets](https://github.com/mapitman/hollywood-directors-cut/pull/24) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (1 week ago)
-- [Replace screensaver widgets with hacker-style widgets](https://github.com/mapitman/hollywood-directors-cut/pull/23) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (1 week ago)
+- [Replace screensaver widgets with hacker-style widgets](https://github.com/mapitman/hollywood-directors-cut/pull/23) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (2 weeks ago)
 - [Update the README for the new widgets and the build cache](https://github.com/mapitman/hollywood-directors-cut/pull/22) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (2 weeks ago)
 - [Add pipes, cbonsai and nyancat widgets](https://github.com/mapitman/hollywood-directors-cut/pull/21) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (2 weeks ago)
 
