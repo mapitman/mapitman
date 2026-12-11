@@ -49,8 +49,8 @@
 - [Draw pictures and video with Kitty graphics when supported](https://github.com/mapitman/hollywood-directors-cut/pull/25) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (2 weeks ago)
 - [Replace screensaver widgets with hacker-style widgets](https://github.com/mapitman/hollywood-directors-cut/pull/24) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (3 weeks ago)
 - [Replace screensaver widgets with hacker-style widgets](https://github.com/mapitman/hollywood-directors-cut/pull/23) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (3 weeks ago)
-- [Update the README for the new widgets and the build cache](https://github.com/mapitman/hollywood-directors-cut/pull/22) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (3 weeks ago)
-- [Add pipes, cbonsai and nyancat widgets](https://github.com/mapitman/hollywood-directors-cut/pull/21) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (3 weeks ago)
+- [Update the README for the new widgets and the build cache](https://github.com/mapitman/hollywood-directors-cut/pull/22) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (4 weeks ago)
+- [Add pipes, cbonsai and nyancat widgets](https://github.com/mapitman/hollywood-directors-cut/pull/21) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (4 weeks ago)
 
 #### 📜 My recent blog posts
 
