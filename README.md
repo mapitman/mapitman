@@ -2,16 +2,16 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) - Hollywood in a Docker Container - &#34;It&#39;s a UNIX system!&#34; (2 weeks ago)
+- [knobiknows/all-the-bufo](https://github.com/knobiknows/all-the-bufo) - All the bufo emojis you could possibly ask for (1 day ago)
+- [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) - Hollywood in a Docker Container - &#34;It&#39;s a UNIX system!&#34; (3 weeks ago)
 - [mapitman/zoom-detector](https://github.com/mapitman/zoom-detector) - Detects Zoom meeting start and stop and sends messages to an MQTT broker. (1 month ago)
 - [mapitman/mycasts-android](https://github.com/mapitman/mycasts-android) - A podcast listener for Android (1 month ago)
 - [mapitman/dotfiles](https://github.com/mapitman/dotfiles) - My dotfiles. Managed with YADM - https://yadm.io (1 month ago)
-- [mapitman/mdview](https://github.com/mapitman/mdview) - Convert markdown to HTML and launch it in a browser. (1 month ago)
+- [mapitman/mdview](https://github.com/mapitman/mdview) - Convert markdown to HTML and launch it in a browser. (2 months ago)
 - [gettyimages/gettyimages-api](https://github.com/gettyimages/gettyimages-api) - Getty Images API - code samples, help, etc. (2 months ago)
 - [mapitman/myfeeds-android](https://github.com/mapitman/myfeeds-android) - MyFeeds app for Android (3 months ago)
 - [mapitman/disable-thru](https://github.com/mapitman/disable-thru) - Keep the Thru setting switched off on a USB audio input device across restarts and replugs on macOS (3 months ago)
 - [gettyimages/gettyimages-api_nodejs](https://github.com/gettyimages/gettyimages-api_nodejs) - Getty Images API SDK for Node.js (3 months ago)
-- [mapitman/linux-bootstrap](https://github.com/mapitman/linux-bootstrap) - Scripts for bootstrapping my Linux environment (4 months ago)
 
 #### 🌱 My latest projects
 
@@ -41,6 +41,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Add bufo-exclamation and bufo-fyi](https://github.com/knobiknows/all-the-bufo/pull/102) on [knobiknows/all-the-bufo](https://github.com/knobiknows/all-the-bufo) (today)
 - [Color the text widgets with lolcat](https://github.com/mapitman/hollywood-directors-cut/pull/30) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (2 weeks ago)
 - [Animate the sshart widget as a drunken bishop walk](https://github.com/mapitman/hollywood-directors-cut/pull/29) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (2 weeks ago)
 - [Slow down the man widget](https://github.com/mapitman/hollywood-directors-cut/pull/28) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (2 weeks ago)
@@ -50,7 +51,6 @@
 - [Replace screensaver widgets with hacker-style widgets](https://github.com/mapitman/hollywood-directors-cut/pull/24) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (3 weeks ago)
 - [Replace screensaver widgets with hacker-style widgets](https://github.com/mapitman/hollywood-directors-cut/pull/23) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (3 weeks ago)
 - [Update the README for the new widgets and the build cache](https://github.com/mapitman/hollywood-directors-cut/pull/22) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (4 weeks ago)
-- [Add pipes, cbonsai and nyancat widgets](https://github.com/mapitman/hollywood-directors-cut/pull/21) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (4 weeks ago)
 
 #### 📜 My recent blog posts
 
