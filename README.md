@@ -2,7 +2,7 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [knobiknows/all-the-bufo](https://github.com/knobiknows/all-the-bufo) - All the bufo emojis you could possibly ask for (2 days ago)
+- [knobiknows/all-the-bufo](https://github.com/knobiknows/all-the-bufo) - All the bufo emojis you could possibly ask for (3 days ago)
 - [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) - Hollywood in a Docker Container - &#34;It&#39;s a UNIX system!&#34; (3 weeks ago)
 - [mapitman/zoom-detector](https://github.com/mapitman/zoom-detector) - Detects Zoom meeting start and stop and sends messages to an MQTT broker. (1 month ago)
 - [mapitman/mycasts-android](https://github.com/mapitman/mycasts-android) - A podcast listener for Android (1 month ago)
@@ -41,7 +41,7 @@
 
 #### 🔨 My recent Pull Requests
 
-- [Add bufo-exclamation and bufo-fyi](https://github.com/knobiknows/all-the-bufo/pull/102) on [knobiknows/all-the-bufo](https://github.com/knobiknows/all-the-bufo) (1 day ago)
+- [Add bufo-exclamation and bufo-fyi](https://github.com/knobiknows/all-the-bufo/pull/102) on [knobiknows/all-the-bufo](https://github.com/knobiknows/all-the-bufo) (2 days ago)
 - [Color the text widgets with lolcat](https://github.com/mapitman/hollywood-directors-cut/pull/30) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (3 weeks ago)
 - [Animate the sshart widget as a drunken bishop walk](https://github.com/mapitman/hollywood-directors-cut/pull/29) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (3 weeks ago)
 - [Slow down the man widget](https://github.com/mapitman/hollywood-directors-cut/pull/28) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (3 weeks ago)
@@ -56,8 +56,8 @@
 
 - [Colors.js Debacle](https://pitman.io/posts/colors.js-debacle/) (4 years ago)
 - [Restore Gnome Titlebar Buttons](https://pitman.io/posts/restore-gnome-titlebar-buttons/) (6 years ago)
-- [Enabling Hibernation on Ubuntu](https://pitman.io/posts/enabling-hibernation-on-ubuntu/) (6 years ago)
-- [Fix No Wifi After Resume on Ubuntu](https://pitman.io/posts/fix-no-wifi-after-resume-on-ubuntu/) (6 years ago)
+- [Enabling Hibernation on Ubuntu](https://pitman.io/posts/enabling-hibernation-on-ubuntu/) (7 years ago)
+- [Fix No Wifi After Resume on Ubuntu](https://pitman.io/posts/fix-no-wifi-after-resume-on-ubuntu/) (7 years ago)
 - [No Wifi Access After Resume From Sleep on Linux](https://pitman.io/posts/no-wifi-access-after-resume-from-sleep/) (7 years ago)
 
 #### 📓 Gists I wrote
