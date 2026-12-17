@@ -2,8 +2,8 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [mapitman/mycasts-android](https://github.com/mapitman/mycasts-android) - A podcast listener for Android (2 days ago)
-- [knobiknows/all-the-bufo](https://github.com/knobiknows/all-the-bufo) - All the bufo emojis you could possibly ask for (5 days ago)
+- [mapitman/mycasts-android](https://github.com/mapitman/mycasts-android) - A podcast listener for Android (3 days ago)
+- [knobiknows/all-the-bufo](https://github.com/knobiknows/all-the-bufo) - All the bufo emojis you could possibly ask for (6 days ago)
 - [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) - Hollywood in a Docker Container - &#34;It&#39;s a UNIX system!&#34; (3 weeks ago)
 - [mapitman/zoom-detector](https://github.com/mapitman/zoom-detector) - Detects Zoom meeting start and stop and sends messages to an MQTT broker. (1 month ago)
 - [mapitman/dotfiles](https://github.com/mapitman/dotfiles) - My dotfiles. Managed with YADM - https://yadm.io (1 month ago)
@@ -11,7 +11,7 @@
 - [gettyimages/gettyimages-api](https://github.com/gettyimages/gettyimages-api) - Getty Images API - code samples, help, etc. (2 months ago)
 - [mapitman/myfeeds-android](https://github.com/mapitman/myfeeds-android) - MyFeeds app for Android (3 months ago)
 - [mapitman/disable-thru](https://github.com/mapitman/disable-thru) - Keep the Thru setting switched off on a USB audio input device across restarts and replugs on macOS (3 months ago)
-- [gettyimages/gettyimages-api_nodejs](https://github.com/gettyimages/gettyimages-api_nodejs) - Getty Images API SDK for Node.js (3 months ago)
+- [gettyimages/gettyimages-api_nodejs](https://github.com/gettyimages/gettyimages-api_nodejs) - Getty Images API SDK for Node.js (4 months ago)
 
 #### 🌱 My latest projects
 
@@ -28,8 +28,8 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [gettyimages/gettyimages-api_dotnet](https://github.com/gettyimages/gettyimages-api_dotnet) ([10.0.1](https://github.com/gettyimages/gettyimages-api_dotnet/releases/tag/10.0.1), 2 days ago) - Getty Images API SDK - .NET
-- [gettyimages/gettyimages-api_nodejs](https://github.com/gettyimages/gettyimages-api_nodejs) ([7.0.1](https://github.com/gettyimages/gettyimages-api_nodejs/releases/tag/7.0.1), 2 days ago) - Getty Images API SDK for Node.js
+- [gettyimages/gettyimages-api_dotnet](https://github.com/gettyimages/gettyimages-api_dotnet) ([10.0.1](https://github.com/gettyimages/gettyimages-api_dotnet/releases/tag/10.0.1), 3 days ago) - Getty Images API SDK - .NET
+- [gettyimages/gettyimages-api_nodejs](https://github.com/gettyimages/gettyimages-api_nodejs) ([7.0.1](https://github.com/gettyimages/gettyimages-api_nodejs/releases/tag/7.0.1), 3 days ago) - Getty Images API SDK for Node.js
 - [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) ([v2.6.0](https://github.com/mapitman/hollywood-directors-cut/releases/tag/v2.6.0), 3 weeks ago) - Hollywood in a Docker Container - &#34;It&#39;s a UNIX system!&#34;
 - [mapitman/mycasts-android](https://github.com/mapitman/mycasts-android) ([v0.9.0](https://github.com/mapitman/mycasts-android/releases/tag/v0.9.0), 1 month ago) - A podcast listener for Android
 - [mapitman/mdview](https://github.com/mapitman/mdview) ([1.9.0](https://github.com/mapitman/mdview/releases/tag/1.9.0), 3 months ago) - Convert markdown to HTML and launch it in a browser.
@@ -41,14 +41,14 @@
 
 #### 🔨 My recent Pull Requests
 
-- [Add bufo-exclamation and bufo-fyi](https://github.com/knobiknows/all-the-bufo/pull/102) on [knobiknows/all-the-bufo](https://github.com/knobiknows/all-the-bufo) (4 days ago)
+- [Add bufo-exclamation and bufo-fyi](https://github.com/knobiknows/all-the-bufo/pull/102) on [knobiknows/all-the-bufo](https://github.com/knobiknows/all-the-bufo) (5 days ago)
 - [Color the text widgets with lolcat](https://github.com/mapitman/hollywood-directors-cut/pull/30) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (3 weeks ago)
 - [Animate the sshart widget as a drunken bishop walk](https://github.com/mapitman/hollywood-directors-cut/pull/29) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (3 weeks ago)
 - [Slow down the man widget](https://github.com/mapitman/hollywood-directors-cut/pull/28) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (3 weeks ago)
 - [Remove the bmon widget](https://github.com/mapitman/hollywood-directors-cut/pull/27) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (3 weeks ago)
 - [Require at least 3 panes](https://github.com/mapitman/hollywood-directors-cut/pull/26) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (3 weeks ago)
 - [Draw pictures and video with Kitty graphics when supported](https://github.com/mapitman/hollywood-directors-cut/pull/25) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (3 weeks ago)
-- [Replace screensaver widgets with hacker-style widgets](https://github.com/mapitman/hollywood-directors-cut/pull/24) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (3 weeks ago)
+- [Replace screensaver widgets with hacker-style widgets](https://github.com/mapitman/hollywood-directors-cut/pull/24) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (4 weeks ago)
 - [Replace screensaver widgets with hacker-style widgets](https://github.com/mapitman/hollywood-directors-cut/pull/23) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (4 weeks ago)
 - [Update the README for the new widgets and the build cache](https://github.com/mapitman/hollywood-directors-cut/pull/22) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (1 month ago)
 
