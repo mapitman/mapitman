@@ -2,8 +2,8 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [mapitman/linux-bootstrap](https://github.com/mapitman/linux-bootstrap) - Scripts for bootstrapping my Linux environment (today)
 - [mapitman/dotfiles](https://github.com/mapitman/dotfiles) - My dotfiles. Managed with YADM - https://yadm.io (1 day ago)
-- [mapitman/linux-bootstrap](https://github.com/mapitman/linux-bootstrap) - Scripts for bootstrapping my Linux environment (2 days ago)
 - [mapitman/mycasts-android](https://github.com/mapitman/mycasts-android) - A podcast listener for Android (4 days ago)
 - [knobiknows/all-the-bufo](https://github.com/knobiknows/all-the-bufo) - All the bufo emojis you could possibly ask for (1 week ago)
 - [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) - Hollywood in a Docker Container - &#34;It&#39;s a UNIX system!&#34; (3 weeks ago)
@@ -41,6 +41,7 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Replace Ghostty with kitty and fix Debian bootstrap failures](https://github.com/mapitman/linux-bootstrap/pull/48) on [mapitman/linux-bootstrap](https://github.com/mapitman/linux-bootstrap) (today)
 - [Add extra tools from daily-driver Debian install](https://github.com/mapitman/linux-bootstrap/pull/47) on [mapitman/linux-bootstrap](https://github.com/mapitman/linux-bootstrap) (1 day ago)
 - [Add bufo-exclamation and bufo-fyi](https://github.com/knobiknows/all-the-bufo/pull/102) on [knobiknows/all-the-bufo](https://github.com/knobiknows/all-the-bufo) (6 days ago)
 - [Color the text widgets with lolcat](https://github.com/mapitman/hollywood-directors-cut/pull/30) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (3 weeks ago)
@@ -50,7 +51,6 @@
 - [Require at least 3 panes](https://github.com/mapitman/hollywood-directors-cut/pull/26) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (3 weeks ago)
 - [Draw pictures and video with Kitty graphics when supported](https://github.com/mapitman/hollywood-directors-cut/pull/25) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (3 weeks ago)
 - [Replace screensaver widgets with hacker-style widgets](https://github.com/mapitman/hollywood-directors-cut/pull/24) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (4 weeks ago)
-- [Replace screensaver widgets with hacker-style widgets](https://github.com/mapitman/hollywood-directors-cut/pull/23) on [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) (1 month ago)
 
 #### 📜 My recent blog posts
 
