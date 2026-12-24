@@ -41,6 +41,8 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Download the top 5 of Next Up to the watch automatically (issue #325)](https://github.com/mapitman/mycasts-android/pull/327) on [mapitman/mycasts-android](https://github.com/mapitman/mycasts-android) (today)
+- [Download and play episodes on the watch (issue #324)](https://github.com/mapitman/mycasts-android/pull/326) on [mapitman/mycasts-android](https://github.com/mapitman/mycasts-android) (today)
 - [Update workflow actions to Node 24 versions (issue #291)](https://github.com/mapitman/mycasts-android/pull/323) on [mapitman/mycasts-android](https://github.com/mapitman/mycasts-android) (today)
 - [Survive failed DataStore writes on a full disk (issue #318)](https://github.com/mapitman/mycasts-android/pull/322) on [mapitman/mycasts-android](https://github.com/mapitman/mycasts-android) (today)
 - [Start auto-advanced episodes at their saved position (issue #319)](https://github.com/mapitman/mycasts-android/pull/321) on [mapitman/mycasts-android](https://github.com/mapitman/mycasts-android) (today)
@@ -49,8 +51,6 @@
 - [Skip the browser in GitHub login on headless machines](https://github.com/mapitman/linux-bootstrap/pull/54) on [mapitman/linux-bootstrap](https://github.com/mapitman/linux-bootstrap) (1 day ago)
 - [Install JetBrains Toolbox only with desktop apps on Debian](https://github.com/mapitman/linux-bootstrap/pull/53) on [mapitman/linux-bootstrap](https://github.com/mapitman/linux-bootstrap) (2 days ago)
 - [Add shellcheck to the bootstrap package lists](https://github.com/mapitman/linux-bootstrap/pull/52) on [mapitman/linux-bootstrap](https://github.com/mapitman/linux-bootstrap) (4 days ago)
-- [Announce each bootstrap step before it runs](https://github.com/mapitman/linux-bootstrap/pull/51) on [mapitman/linux-bootstrap](https://github.com/mapitman/linux-bootstrap) (4 days ago)
-- [Add GitHub login prompt and single-key yes/no prompts](https://github.com/mapitman/linux-bootstrap/pull/50) on [mapitman/linux-bootstrap](https://github.com/mapitman/linux-bootstrap) (4 days ago)
 
 #### 📜 My recent blog posts
 
