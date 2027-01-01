@@ -2,12 +2,12 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [mapitman/mycasts-android](https://github.com/mapitman/mycasts-android) - A podcast listener for Android (3 days ago)
+- [mapitman/mycasts-android](https://github.com/mapitman/mycasts-android) - A podcast listener for Android (4 days ago)
 - [mapitman/linux-bootstrap](https://github.com/mapitman/linux-bootstrap) - Scripts for bootstrapping my Linux environment (1 week ago)
 - [mapitman/dotfiles](https://github.com/mapitman/dotfiles) - My dotfiles. Managed with YADM - https://yadm.io (1 week ago)
-- [knobiknows/all-the-bufo](https://github.com/knobiknows/all-the-bufo) - All the bufo emojis you could possibly ask for (2 weeks ago)
+- [knobiknows/all-the-bufo](https://github.com/knobiknows/all-the-bufo) - All the bufo emojis you could possibly ask for (3 weeks ago)
 - [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) - Hollywood in a Docker Container - &#34;It&#39;s a UNIX system!&#34; (1 month ago)
-- [mapitman/zoom-detector](https://github.com/mapitman/zoom-detector) - Detects Zoom meeting start and stop and sends messages to an MQTT broker. (1 month ago)
+- [mapitman/zoom-detector](https://github.com/mapitman/zoom-detector) - Detects Zoom meeting start and stop and sends messages to an MQTT broker. (2 months ago)
 - [mapitman/mdview](https://github.com/mapitman/mdview) - Convert markdown to HTML and launch it in a browser. (2 months ago)
 - [gettyimages/gettyimages-api](https://github.com/gettyimages/gettyimages-api) - Getty Images API - code samples, help, etc. (3 months ago)
 - [mapitman/myfeeds-android](https://github.com/mapitman/myfeeds-android) - MyFeeds app for Android (4 months ago)
@@ -28,8 +28,8 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [gettyimages/gettyimages-api_nodejs](https://github.com/gettyimages/gettyimages-api_nodejs) ([7.0.3](https://github.com/gettyimages/gettyimages-api_nodejs/releases/tag/7.0.3), 2 days ago) - Getty Images API SDK for Node.js
-- [mapitman/mycasts-android](https://github.com/mapitman/mycasts-android) ([v0.10.0](https://github.com/mapitman/mycasts-android/releases/tag/v0.10.0), 2 days ago) - A podcast listener for Android
+- [gettyimages/gettyimages-api_nodejs](https://github.com/gettyimages/gettyimages-api_nodejs) ([7.0.3](https://github.com/gettyimages/gettyimages-api_nodejs/releases/tag/7.0.3), 3 days ago) - Getty Images API SDK for Node.js
+- [mapitman/mycasts-android](https://github.com/mapitman/mycasts-android) ([v0.10.0](https://github.com/mapitman/mycasts-android/releases/tag/v0.10.0), 3 days ago) - A podcast listener for Android
 - [gettyimages/gettyimages-api_dotnet](https://github.com/gettyimages/gettyimages-api_dotnet) ([10.0.1](https://github.com/gettyimages/gettyimages-api_dotnet/releases/tag/10.0.1), 2 weeks ago) - Getty Images API SDK - .NET
 - [mapitman/hollywood-directors-cut](https://github.com/mapitman/hollywood-directors-cut) ([v2.6.0](https://github.com/mapitman/hollywood-directors-cut/releases/tag/v2.6.0), 1 month ago) - Hollywood in a Docker Container - &#34;It&#39;s a UNIX system!&#34;
 - [mapitman/mdview](https://github.com/mapitman/mdview) ([1.9.0](https://github.com/mapitman/mdview/releases/tag/1.9.0), 4 months ago) - Convert markdown to HTML and launch it in a browser.
@@ -41,7 +41,7 @@
 
 #### 🔨 My recent Pull Requests
 
-- [Update rows in place during the watch sync (issue #328)](https://github.com/mapitman/mycasts-android/pull/329) on [mapitman/mycasts-android](https://github.com/mapitman/mycasts-android) (2 days ago)
+- [Update rows in place during the watch sync (issue #328)](https://github.com/mapitman/mycasts-android/pull/329) on [mapitman/mycasts-android](https://github.com/mapitman/mycasts-android) (3 days ago)
 - [Download the top 5 of Next Up to the watch automatically (issue #325)](https://github.com/mapitman/mycasts-android/pull/327) on [mapitman/mycasts-android](https://github.com/mapitman/mycasts-android) (1 week ago)
 - [Download and play episodes on the watch (issue #324)](https://github.com/mapitman/mycasts-android/pull/326) on [mapitman/mycasts-android](https://github.com/mapitman/mycasts-android) (1 week ago)
 - [Update workflow actions to Node 24 versions (issue #291)](https://github.com/mapitman/mycasts-android/pull/323) on [mapitman/mycasts-android](https://github.com/mapitman/mycasts-android) (1 week ago)
